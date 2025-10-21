@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesión</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+        }
+        /* Define custom colors for the parrilla theme */
+        .bg-asador-red { background-color: #A31C1F; } 
+        .hover\:bg-asador-red-dark:hover { background-color: #8D171A; }
+        .text-asador-red { color: #A31C1F; }
+        .focus\:ring-asador-red:focus { --tw-ring-color: #A31C1F; }
+        .border-asador-red { border-color: #A31C1F; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen flex flex-col">
+
+    <nav class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-extrabold text-asador-red mr-4">
+                        <a href="index.html">El Asador</a>
+                    </span>
+                    <a href="index.html" class="text-white bg-asador-red hover:bg-asador-red-dark px-4 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">
+                        HOME
+                    </a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="/register" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">
+                        Registrarse
+                    </a>
+                    <a href="/" class="text-white bg-asador-red hover:bg-asador-red-dark px-4 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">
+                        Inicio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex items-center justify-center p-4">
+        <div class="bg-white p-8 rounded-xl shadow-2xl w-full max-w-md border border-gray-200">
+            <h2 class="text-3xl font-extrabold mb-8 text-center text-gray-900">
+                👋 Iniciar Sesión
+            </h2>
+            <form action="/login" method="POST" class="space-y-6">
+                <div>
+                    <label for="username" class="block text-sm font-medium text-gray-700">Usuario</label>
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        required
+                        placeholder="Ingresa tu nombre de usuario"
+                        class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-asador-red focus:border-asador-red transition duration-150 ease-in-out"
+                    >
+                </div>
+                <div>
+                    <label for="password" class="block text-sm font-medium text-gray-700">Contraseña</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        required
+                        placeholder="Ingresa tu contraseña"
+                        class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-asador-red focus:border-asador-red transition duration-150 ease-in-out"
+                    >
+                </div>
+                <div>
+                    <button
+                        type="submit"
+                        class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-lg font-medium text-white bg-asador-red hover:bg-asador-red-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-asador-red transition duration-150 ease-in-out"
+                    >
+                        Iniciar Sesión
+                    </button>
+                </div>
+            </form>
+            <div class="mt-6 text-center">
+                <p class="text-sm text-gray-600">
+                    ¿No tienes una cuenta?
+                    <a href="/register" class="font-medium text-asador-red hover:text-asador-red-dark hover:underline">
+                        Crea una aquí
+                    </a>
+                </p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

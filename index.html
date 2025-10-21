@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parrilladas "El Asador" - Inicio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Sets the universal font for consistency across all pages */
+        body {
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+        }
+        /* Define a custom color for the parrilla theme */
+        .bg-asador-red { background-color: #A31C1F; } /* Deep, rich red */
+        .hover\:bg-asador-red-dark:hover { background-color: #8D171A; }
+        .text-asador-red { color: #A31C1F; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen flex flex-col">
+
+    <!-- 1. NAVIGATION BAR (Standard template - Adjusted color and active link) -->
+    <nav class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-extrabold text-asador-red">
+                        <a href="index.html">El Asador</a>
+                    </span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" id="nav-home" class="text-asador-red border-b-2 border-asador-red px-3 py-2 text-sm font-medium">HOME</a>
+                    <a href="menu.html" id="nav-menu" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">MENU</a>
+                    <a href="promociones.html" id="nav-promociones" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">PROMOCIONES</a>
+                    <a href="delivery.html" id="nav-delivery" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">DELIVERY</a>
+                    <a href="reserva.html" id="nav-reservas" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">RESERVAS</a>
+                    <a href="contacto.html" id="nav-contacto" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">CONTACTO</a>
+                    <a href="nosotros.html" id="nav-nosotros" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">NOSOTROS</a>
+                    <a href="checkout.html" class="text-gray-900 hover:text-asador-red p-2 rounded-full">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        
+        <div class="relative h-96 bg-gray-700 flex items-center justify-center shadow-lg">
+            <!-- ⚠️ HERO IMAGE PLACEHOLDER: Replace this background image URL -->
+            <img 
+                src="https://placehold.co/1920x400/36454f/ffffff?text=Parrilla+en+Primer+Plano" 
+                alt="Carne a la parrilla" 
+                class="absolute inset-0 w-full h-full object-cover opacity-70"
+                onerror="this.src='https://placehold.co/1920x400/36454f/ffffff?text=Parrilla+en+Primer+Plano';"
+            >
+            <div class="relative text-center p-8 bg-black bg-opacity-40 rounded-xl">
+                <h1 class="text-5xl font-extrabold text-white mb-4">
+                    Parrilladas "El Asador"
+                </h1>
+                <p class="text-xl text-gray-200 mb-8">
+                    El sabor auténtico de la carne a la brasa. Calidad, tradición y buen ambiente.
+                </p>
+                <a href="menu.html" class="inline-block px-8 py-3 rounded-lg shadow-xl text-lg font-bold text-white bg-asador-red hover:bg-asador-red-dark transition duration-300">
+                    Ver Menú y Ordenar
+                </a>
+                <a href="reserva.html" class="ml-4 inline-block px-8 py-3 rounded-lg shadow-xl text-lg font-bold text-white border-2 border-white hover:bg-white hover:text-asador-red transition duration-300">
+                    Hacer una Reserva
+                </a>
+            </div>
+        </div>
+
+        <!-- Featured Content Section -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            
+            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800 border-b-2 border-asador-red pb-2 inline-block mx-auto">
+                Nuestras Especialidades
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
+                
+                <!-- Feature Card 1: Cortes Premium -->
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center border border-gray-200">
+                    <div class="text-5xl mb-4 text-asador-red">🥩</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Cortes Premium</h3>
+                    <p class="text-gray-600 text-sm">Selección de la mejor carne nacional e importada, madurada a la perfección.</p>
+                </div>
+
+                <!-- Feature Card 2: Ambiente Familiar -->
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center border border-gray-200">
+                    <div class="text-5xl mb-4 text-asador-red">👨‍👩‍👧‍👦</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Ambiente Familiar</h3>
+                    <p class="text-gray-600 text-sm">El lugar ideal para disfrutar con amigos y familia. Amplios espacios y servicio atento.</p>
+                </div>
+
+                <!-- Feature Card 3: Reserva Fácil -->
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center border border-gray-200">
+                    <div class="text-5xl mb-4 text-asador-red">🗓️</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Reserva tu Mesa</h3>
+                    <p class="text-gray-600 text-sm">Garantiza tu lugar en pocos clics utilizando nuestro sistema de reservas online.</p>
+                </div>
+            </div>
+
+            <!-- Promotion Block -->
+            <div class="mt-16 bg-asador-red text-white p-10 rounded-xl shadow-2xl flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <h3 class="text-3xl font-bold">¡PROMOCIÓN DE LA SEMANA!</h3>
+                    <p class="text-lg">20% de descuento en todos nuestros vinos de reserva.</p>
+                </div>
+                <a href="promociones.html" class="px-6 py-3 rounded-lg font-bold text-asador-red bg-white hover:bg-gray-200 transition duration-300">
+                    Ver Detalles
+                </a>
+            </div>
+            
+        </div>
+    </main>
+    
+    <!-- Footer (Added for completeness and consistency) -->
+    <footer class="bg-gray-900 text-white mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-sm text-gray-400">
+            &copy; 2025 Parrilladas "El Asador". Todos los derechos reservados.
+        </div>
+    </footer>
+</body>
+</html>

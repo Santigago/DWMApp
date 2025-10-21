@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Sets the universal font for consistency across all pages */
+        body {
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+        }
+        /* Define custom colors for the parrilla theme */
+        .bg-asador-red { background-color: #A31C1F; } 
+        .hover\:bg-asador-red-dark:hover { background-color: #8D171A; }
+        .text-asador-red { color: #A31C1F; }
+        .focus\:ring-asador-red:focus { --tw-ring-color: #A31C1F; }
+        .border-asador-red { border-color: #A31C1F; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen flex flex-col">
+
+    <nav class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-extrabold text-asador-red">
+                        <a href="index.html">El Asador</a>
+                    </span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" id="nav-home" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">HOME</a>
+                    <a href="menu.html" id="nav-menu" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">MENU</a>
+                    <a href="promociones.html" id="nav-promociones" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">PROMOCIONES</a>
+                    <a href="delivery.html" id="nav-delivery" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">DELIVERY</a>
+                    <a href="reserva.html" id="nav-reservas" class="text-asador-red border-b-2 border-asador-red px-3 py-2 text-sm font-medium">RESERVAS</a>
+                    <a href="contacto.html" id="nav-contacto" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">CONTACTO</a>
+                    <a href="nosotros.html" id="nav-nosotros" class="text-gray-900 hover:text-asador-red px-3 py-2 rounded-md text-sm font-medium">NOSOTROS</a>
+                    <a href="checkout.html" class="text-gray-900 hover:text-asador-red p-2 rounded-full">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex items-center justify-center p-4 py-12">
+        <div class="bg-white p-8 rounded-xl shadow-2xl w-full max-w-2xl border border-gray-200">
+            <h2 class="text-3xl font-extrabold mb-8 text-center text-gray-900">
+                Gestión de Reservas
+            </h2>
+            
+            <form action="/api/reservar" method="POST" class="space-y-6">
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    
+                    <div class="space-y-6">
+                        
+                        <div class="bg-gray-100 p-4 rounded-lg shadow-inner border border-gray-200">
+                            <h4 class="text-lg font-semibold mb-3 text-center text-gray-800">Selecciona Fecha y Hora</h4>
+                            
+                            <div class="flex justify-between items-center mb-3 text-gray-700 font-medium">
+                                <button type="button" class="text-asador-red hover:text-asador-red-dark focus:outline-none p-1 rounded-full">&lt;</button>
+                                <span>Diciembre 2025</span> <button type="button" class="text-asador-red hover:text-asador-red-dark focus:outline-none p-1 rounded-full">&gt;</button>
+                            </div>
+
+                            <div class="text-xs text-center text-gray-500 mb-1 grid grid-cols-7 gap-1">
+                                <span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span class="text-red-500">Sá</span><span class="text-red-500">Do</span>
+                            </div>
+                            <div class="grid grid-cols-7 gap-1 text-sm">
+                                <span class="p-1 text-center text-gray-500"></span>
+                                <span class="p-1 text-center text-gray-500"></span>
+                                <span class="p-1 text-center text-gray-500"></span>
+                                <span class="p-1 text-center text-gray-500"></span>
+                                <span class="p-1 text-center text-gray-500"></span>
+                                <span class="p-1 text-center text-red-500">1</span>
+                                <span class="p-1 text-center text-red-500">2</span>
+                                
+                                <span class="p-1 text-center text-gray-700">3</span>
+                                <span class="p-1 text-center text-gray-700">4</span>
+                                <span class="p-1 text-center bg-asador-red text-white rounded-full font-bold">5</span> 
+                                <span class="p-1 text-center text-gray-700">6</span>
+                                <span class="p-1 text-center text-gray-700">7</span>
+                                <span class="p-1 text-center text-red-500">8</span>
+                                <span class="p-1 text-center text-red-500">9</span>
+                                
+                                <span class="p-1 text-center text-gray-700">10</span>
+                                <span class="p-1 text-center text-gray-700">...</span>
+                                <span class="p-1 text-center text-gray-700">30</span>
+                                <span class="p-1 text-center text-gray-700">31</span>
+                            </div>
+                            
+                            <p class="text-xs text-center text-gray-500 mt-4">
+                                Seleccionado: Lunes, 5 de Diciembre
+                            </p>
+                        </div>
+                        
+                        <div class="flex justify-center space-x-4">
+                            <div class="w-20">
+                                <label for="hour" class="block text-xs font-medium text-gray-500 text-center uppercase mb-1">HH</label>
+                                <select id="hour" name="hora" required class="block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-asador-red focus:border-asador-red appearance-none">
+                                    <option value="18">18</option>
+                                    <option value="19">19</option>
+                                    <option value="20">20</option>
+                                    <option value="21">21</option>
+                                </select>
+                            </div>
+                            <div class="w-20">
+                                <label for="minute" class="block text-xs font-medium text-gray-500 text-center uppercase mb-1">MM</label>
+                                <select id="minute" name="minuto" required class="block w-full px-3 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-asador-red focus:border-asador-red appearance-none">
+                                    <option value="00">00</option>
+                                    <option value="15">15</option>
+                                    <option value="30">30</option>
+                                    <option value="45">45</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-lg font-medium text-white bg-asador-red hover:bg-asador-red-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-asador-red transition duration-150 ease-in-out mt-6"
+                        >
+                            Confirmar Reserva
+                        </button>
+                    </div>
+
+                    <div class="space-y-4 pt-12 md:pt-0">
+                        <h4 class="text-xl font-bold text-gray-800 border-b pb-2 mb-4">Detalles Adicionales</h4>
+
+                        <div>
+                            <label for="comensales" class="block text-sm font-medium text-gray-700">Número de Comensales</label>
+                            <input
+                                type="number"
+                                id="comensales"
+                                name="comensales"
+                                required
+                                min="1"
+                                max="10"
+                                placeholder="Ej: 2 personas"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-asador-red focus:border-asador-red transition duration-150 ease-in-out"
+                            >
+                        </div>
+                        
+                        <div>
+                            <label for="nombre" class="block text-sm font-medium text-gray-700">Nombre de la Reserva</label>
+                            <input
+                                type="text"
+                                id="nombre"
+                                name="nombre"
+                                required
+                                placeholder="Tu nombre completo"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-asador-red focus:border-asador-red transition duration-150 ease-in-out"
+                            >
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Correo Electrónico</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                                placeholder="ejemplo@correo.com"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-asador-red focus:border-asador-red transition duration-150 ease-in-out"
+                            >
+                        </div>
+                        
+                    </div>
+
+                </div>
+
+            </form>
+
+            <div id="error-message-date" class="hidden mt-6 bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative" role="alert">
+                <strong class="font-bold">Error:</strong>
+                <span class="block sm:inline">Fecha u hora no disponible.</span>
+            </div>
+            
+        </div>
+    </main>
+</body>
+</html>
